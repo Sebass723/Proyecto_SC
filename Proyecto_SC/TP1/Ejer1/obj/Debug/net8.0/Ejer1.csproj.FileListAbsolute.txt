@@ -1,0 +1,14 @@
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\bin\Debug\net8.0\Ejer1.exe
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\bin\Debug\net8.0\Ejer1.deps.json
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\bin\Debug\net8.0\Ejer1.runtimeconfig.json
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\bin\Debug\net8.0\Ejer1.dll
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\bin\Debug\net8.0\Ejer1.pdb
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\Ejer1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\Ejer1.AssemblyInfoInputs.cache
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\Ejer1.AssemblyInfo.cs
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\Ejer1.csproj.CoreCompileInputs.cache
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\Ejer1.dll
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\refint\Ejer1.dll
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\Ejer1.pdb
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\Ejer1.genruntimeconfig.cache
+C:\Users\mc412\Desktop\Proyecto_SC\TP1\Ejer1\obj\Debug\net8.0\ref\Ejer1.dll

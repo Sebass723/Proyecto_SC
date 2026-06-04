@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{013AE8CB-C3D5-41E6-9214-A991D57674AE}|Ejer6\\Ejer6.csproj|c:\\users\\mc412\\desktop\\proyecto_sc\\tp5\\ejer6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013AE8CB-C3D5-41E6-9214-A991D57674AE}|Ejer6\\Ejer6.csproj|solutionrelative:ejer6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{348B9E69-D9E9-45D1-BDA1-5ACDE1B79C16}|Ejer5\\Ejer5.csproj|c:\\users\\mc412\\desktop\\proyecto_sc\\tp5\\ejer5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{348B9E69-D9E9-45D1-BDA1-5ACDE1B79C16}|Ejer5\\Ejer5.csproj|solutionrelative:ejer5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8CEB60D-1455-4D94-A5D9-B9D95DC1CA98}|Ejer4\\Ejer4.csproj|c:\\users\\mc412\\desktop\\proyecto_sc\\tp5\\ejer4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8CEB60D-1455-4D94-A5D9-B9D95DC1CA98}|Ejer4\\Ejer4.csproj|solutionrelative:ejer4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2330FD7C-06D5-4B1B-BA37-05BB3AA5678B}|Ejer3\\Ejer3.csproj|c:\\users\\mc412\\desktop\\proyecto_sc\\tp5\\ejer3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2330FD7C-06D5-4B1B-BA37-05BB3AA5678B}|Ejer3\\Ejer3.csproj|solutionrelative:ejer3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22DC3C3D-19F0-46C4-9CF6-38AD9E3F9EA3}|Ejer2\\Ejer2.csproj|c:\\users\\mc412\\desktop\\proyecto_sc\\tp5\\ejer2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22DC3C3D-19F0-46C4-9CF6-38AD9E3F9EA3}|Ejer2\\Ejer2.csproj|solutionrelative:ejer2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{668991B0-B6CE-4ED0-929D-04346B67C351}|Ejer1\\Ejer1.csproj|c:\\users\\mc412\\desktop\\proyecto_sc\\tp5\\ejer1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{668991B0-B6CE-4ED0-929D-04346B67C351}|Ejer1\\Ejer1.csproj|solutionrelative:ejer1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer6\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer6\\Program.cs",
+              "ToolTip": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer6\\Program.cs",
+              "RelativeToolTip": "Ejer6\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAywBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:30:36.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer5\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer5\\Program.cs",
+              "ToolTip": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer5\\Program.cs",
+              "RelativeToolTip": "Ejer5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:29:57.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer4\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer4\\Program.cs",
+              "ToolTip": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer4\\Program.cs",
+              "RelativeToolTip": "Ejer4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:29:24.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer3\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer3\\Program.cs",
+              "ToolTip": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer3\\Program.cs",
+              "RelativeToolTip": "Ejer3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:28:48.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer2\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer2\\Program.cs",
+              "ToolTip": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer2\\Program.cs",
+              "RelativeToolTip": "Ejer2\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:28:10.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer1\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer1\\Program.cs",
+              "ToolTip": "C:\\Users\\mc412\\Desktop\\Proyecto_SC\\TP5\\Ejer1\\Program.cs",
+              "RelativeToolTip": "Ejer1\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:27:07.739Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
